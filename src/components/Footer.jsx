@@ -54,9 +54,10 @@ export default function Footer() {
         <div className="border-t border-white/10 pt-8 flex flex-col sm:flex-row items-center justify-between gap-6">
           <div className="flex flex-wrap items-center gap-3">
             <a
-              href="/apk/GOEVENt.apk"
-              download
+              href="https://expo.dev/accounts/kaushal21092003/projects/GoEventApp/builds/37097698-6016-4950-a5b8-d36a6bc0d6c2"
               className="flex items-center gap-2 bg-brand-500 hover:bg-brand-600 text-white font-heading font-semibold px-5 py-2.5 rounded-full text-sm transition-all hover:shadow-lg hover:shadow-brand-500/30 hover:-translate-y-0.5"
+              target="_blank"
+              rel="noopener noreferrer"
             >
               <Download size={15} />
               Download APK

@@ -49,9 +49,10 @@ export default function Hero() {
             <ArrowRight size={18} />
           </Link>
           <a
-            href="/apk/GOEVENt.apk"
-            download
+            href="https://expo.dev/accounts/kaushal21092003/projects/GoEventApp/builds/37097698-6016-4950-a5b8-d36a6bc0d6c2"
             className="flex items-center gap-2 bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/20 text-white font-heading font-semibold px-8 py-3.5 rounded-full transition-all duration-300 hover:-translate-y-0.5 text-base"
+            target="_blank"
+            rel="noopener noreferrer"
           >
             <Download size={18} />
             Download APK
